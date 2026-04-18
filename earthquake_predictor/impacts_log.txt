@@ -1,0 +1,9 @@
+Loaded 22 impacts
+  noaa_1989_lomaprieta: 63 deaths
+  noaa_1994_northridge: 57 deaths
+  noaa_2008_sichuan: 69197 deaths
+  noaa_2010_haiti: 222570 deaths
+  noaa_2011_tohoku: 18500 deaths
+...
+  noaa_2015_Gorkha: 9000 deaths
+  noaa_2023_Turkey: 50000 deaths

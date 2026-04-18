@@ -1,0 +1,126 @@
+{
+  "generated_at": "2026-04-09T22:52:38.791011",
+  "title": "Earthquake Consequence Prediction System — Academic Report",
+  "sections": {
+    "model_info": {
+      "version": "20260409_224519",
+      "n_features": 24,
+      "feature_columns": [
+        "magnitude",
+        "depth_km",
+        "distance_to_epicenter_km",
+        "estimated_intensity",
+        "population_total",
+        "population_density",
+        "building_count",
+        "building_density",
+        "built_up_area",
+        "critical_facilities_count",
+        "vs30_proxy",
+        "slope_mean",
+        "site_risk_score",
+        "vulnerability_score",
+        "mag_x_pop_density",
+        "mag_x_bld_density",
+        "intensity_x_vulnerability",
+        "intensity_x_critical",
+        "old_building_ratio",
+        "road_density",
+        "critical_infra_density",
+        "emergency_access_score",
+        "district_exposure_score",
+        "district_fragility_score"
+      ],
+      "created_at": "2026-04-09T22:45:19.967816"
+    },
+    "feature_importance": {
+      "feature_name": [
+        "magnitude",
+        "depth_km",
+        "distance_to_epicenter_km",
+        "estimated_intensity",
+        "population_total",
+        "population_density",
+        "building_count",
+        "building_density",
+        "built_up_area",
+        "critical_facilities_count",
+        "vs30_proxy",
+        "slope_mean",
+        "site_risk_score",
+        "vulnerability_score",
+        "mag_x_pop_density",
+        "mag_x_bld_density",
+        "intensity_x_vulnerability",
+        "intensity_x_critical",
+        "old_building_ratio",
+        "road_density",
+        "critical_infra_density",
+        "emergency_access_score",
+        "district_exposure_score",
+        "district_fragility_score"
+      ],
+      "category": [
+        "seismic",
+        "seismic",
+        "spatial",
+        "spatial",
+        "demographic",
+        "demographic",
+        "building",
+        "building",
+        "building",
+        "infrastructure",
+        "terrain",
+        "terrain",
+        "terrain",
+        "composite",
+        "interaction",
+        "interaction",
+        "interaction",
+        "interaction",
+        "building_age",
+        "infrastructure",
+        "infrastructure",
+        "infrastructure",
+        "exposure",
+        "fragility"
+      ]
+    },
+    "limitations": [
+      "Training data is expert-allocated, not real district-level measurements",
+      "Only 125 district-level records (limited statistical power)",
+      "USGS API inaccessible in current environment — no live earthquake ingestion",
+      "95% confidence intervals use bootstrap approximation, not true ensemble",
+      "No real-time model retraining scheduler",
+      "SHAP explainability requires separate installation",
+      "Historical targets are proportionally allocated, not directly measured per district",
+      "Model trained on global events, may not transfer perfectly to Almaty/Chengdu",
+      "No uncertainty quantification for economic_loss and buildings_damaged",
+      "No external validation on held-out cities"
+    ],
+    "data_provenance": {
+      "real_data": [
+        "District boundaries from GADM-style GeoJSON (real coordinates)",
+        "Population from WorldPop-style CSV (real 2024 estimates)",
+        "Building counts from OSM-style data (real counts)",
+        "Infrastructure data (road density, hospitals, schools — real proxy)",
+        "Soil types (expert-assigned based on geological surveys)"
+      ],
+      "allocated_targets": [
+        "District-level fatalities allocated from event-level totals",
+        "District-level economic loss allocated from event-level totals",
+        "District-level building damage allocated from event-level totals",
+        "Allocation weights based on population × vulnerability × distance"
+      ],
+      "not_yet_implemented": [
+        "Real-time USGS earthquake feed (network unavailable)",
+        "Sentinel-2 satellite imagery integration",
+        "Social media (Twitter/Weibo) sentiment features",
+        "Real-time model monitoring and drift detection",
+        "CI/CD pipeline for automated retraining",
+        "Real district-level historical casualty databases (EM-DAT district-level)"
+      ]
+    }
+  }
+}

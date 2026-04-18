@@ -1,0 +1,205 @@
+[
+  {
+    "district_id": 101,
+    "district_name": "",
+    "city_name": "Almaty",
+    "est_fatalities_mean": 0,
+    "est_fatalities_95ci": [
+      0,
+      0.0
+    ],
+    "est_econ_loss_mean": 0,
+    "est_buildings_damaged_mean": 0,
+    "confidence_scores": [
+      0.7,
+      0.75,
+      0.8
+    ],
+    "recommended_resources": {
+      "rescue_teams": 1,
+      "med_kits": 10,
+      "tents": 0
+    },
+    "data_sources_used": [
+      "NOAA/NCEI",
+      "OpenStreetMap",
+      "Demo Mode"
+    ],
+    "timestamp": "2026-04-09T08:43:07.439462+00:00",
+    "is_demo": true
+  },
+  {
+    "district_id": 102,
+    "district_name": "",
+    "city_name": "Almaty",
+    "est_fatalities_mean": 0,
+    "est_fatalities_95ci": [
+      0,
+      0.0
+    ],
+    "est_econ_loss_mean": 0,
+    "est_buildings_damaged_mean": 0,
+    "confidence_scores": [
+      0.7,
+      0.75,
+      0.8
+    ],
+    "recommended_resources": {
+      "rescue_teams": 1,
+      "med_kits": 10,
+      "tents": 0
+    },
+    "data_sources_used": [
+      "NOAA/NCEI",
+      "OpenStreetMap",
+      "Demo Mode"
+    ],
+    "timestamp": "2026-04-09T08:43:07.439665+00:00",
+    "is_demo": true
+  },
+  {
+    "district_id": 103,
+    "district_name": "",
+    "city_name": "Almaty",
+    "est_fatalities_mean": 0,
+    "est_fatalities_95ci": [
+      0,
+      0.0
+    ],
+    "est_econ_loss_mean": 0,
+    "est_buildings_damaged_mean": 0,
+    "confidence_scores": [
+      0.7,
+      0.75,
+      0.8
+    ],
+    "recommended_resources": {
+      "rescue_teams": 1,
+      "med_kits": 10,
+      "tents": 0
+    },
+    "data_sources_used": [
+      "NOAA/NCEI",
+      "OpenStreetMap",
+      "Demo Mode"
+    ],
+    "timestamp": "2026-04-09T08:43:07.439845+00:00",
+    "is_demo": true
+  },
+  {
+    "district_id": 104,
+    "district_name": "",
+    "city_name": "Almaty",
+    "est_fatalities_mean": 0,
+    "est_fatalities_95ci": [
+      0,
+      0.0
+    ],
+    "est_econ_loss_mean": 0,
+    "est_buildings_damaged_mean": 0,
+    "confidence_scores": [
+      0.7,
+      0.75,
+      0.8
+    ],
+    "recommended_resources": {
+      "rescue_teams": 1,
+      "med_kits": 10,
+      "tents": 0
+    },
+    "data_sources_used": [
+      "NOAA/NCEI",
+      "OpenStreetMap",
+      "Demo Mode"
+    ],
+    "timestamp": "2026-04-09T08:43:07.440024+00:00",
+    "is_demo": true
+  },
+  {
+    "district_id": 105,
+    "district_name": "",
+    "city_name": "Almaty",
+    "est_fatalities_mean": 0,
+    "est_fatalities_95ci": [
+      0,
+      0.0
+    ],
+    "est_econ_loss_mean": 0,
+    "est_buildings_damaged_mean": 0,
+    "confidence_scores": [
+      0.7,
+      0.75,
+      0.8
+    ],
+    "recommended_resources": {
+      "rescue_teams": 1,
+      "med_kits": 10,
+      "tents": 0
+    },
+    "data_sources_used": [
+      "NOAA/NCEI",
+      "OpenStreetMap",
+      "Demo Mode"
+    ],
+    "timestamp": "2026-04-09T08:43:07.440198+00:00",
+    "is_demo": true
+  },
+  {
+    "district_id": 106,
+    "district_name": "",
+    "city_name": "Almaty",
+    "est_fatalities_mean": 0,
+    "est_fatalities_95ci": [
+      0,
+      0.0
+    ],
+    "est_econ_loss_mean": 0,
+    "est_buildings_damaged_mean": 0,
+    "confidence_scores": [
+      0.7,
+      0.75,
+      0.8
+    ],
+    "recommended_resources": {
+      "rescue_teams": 1,
+      "med_kits": 10,
+      "tents": 0
+    },
+    "data_sources_used": [
+      "NOAA/NCEI",
+      "OpenStreetMap",
+      "Demo Mode"
+    ],
+    "timestamp": "2026-04-09T08:43:07.440362+00:00",
+    "is_demo": true
+  },
+  {
+    "district_id": 107,
+    "district_name": "",
+    "city_name": "Almaty",
+    "est_fatalities_mean": 0,
+    "est_fatalities_95ci": [
+      0,
+      0.0
+    ],
+    "est_econ_loss_mean": 0,
+    "est_buildings_damaged_mean": 0,
+    "confidence_scores": [
+      0.7,
+      0.75,
+      0.8
+    ],
+    "recommended_resources": {
+      "rescue_teams": 1,
+      "med_kits": 10,
+      "tents": 0
+    },
+    "data_sources_used": [
+      "NOAA/NCEI",
+      "OpenStreetMap",
+      "Demo Mode"
+    ],
+    "timestamp": "2026-04-09T08:43:07.440522+00:00",
+    "is_demo": true
+  }
+]

@@ -1,0 +1,116 @@
+2026-04-09 22:57:46,297 | INFO     | __main__ | Запуск API сервера...
+2026-04-09 22:57:46,297 | INFO     | __main__ | Откройте браузер: http://localhost:8000
+INFO:     Will watch for changes in these directories: ['C:\\Users\\rejep\\Downloads\\bot\\jan1\\earthquake_predictor']
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [8464] using WatchFiles
+2026-04-09 22:57:47,806 | INFO     | database.database | Database инициализирован: C:\Users\rejep\Downloads\bot\jan1\earthquake_predictor\earthquake_system.db
+INFO:     Started server process [30344]
+INFO:     Waiting for application startup.
+2026-04-09 22:57:47,825 | INFO     | api.app | Инициализация БД...
+2026-04-09 22:57:47,828 | INFO     | database.database | Схема БД инициализирована
+2026-04-09 22:57:47,828 | INFO     | database.init_db | Схема БД создана
+2026-04-09 22:57:47,831 | INFO     | database.init_db | Города загружены из config
+2026-04-09 22:57:47,832 | INFO     | data_sources.gadm_loader | Загружено 13 районов из GeoJSON
+2026-04-09 22:57:47,835 | INFO     | database.init_db | Районы загружены из GADM GeoJSON: 13 записей
+2026-04-09 22:57:47,836 | INFO     | data_sources.worldpop_loader | Загружено 13 записей населения из CSV
+2026-04-09 22:57:47,839 | INFO     | database.init_db | Население загружено из WorldPop CSV: 13 записей
+2026-04-09 22:57:47,842 | INFO     | database.init_db | Здания загружены из CSV
+2026-04-09 22:57:47,846 | INFO     | database.init_db | Условия территории загружены из CSV
+2026-04-09 22:57:47,849 | INFO     | database.init_db | Building age загружены из CSV
+2026-04-09 22:57:47,852 | INFO     | database.init_db | Infrastructure data загружены из CSV
+2026-04-09 22:57:47,852 | INFO     | api.app | Загрузка ML моделей...
+2026-04-09 22:57:47,887 | INFO     | watchfiles.main | 5 changes detected
+2026-04-09 22:57:48,571 | INFO     | ml.train_models | Загружено 4/4 моделей
+2026-04-09 22:57:48,573 | INFO     | ml.preprocessing | Preprocessor загружен из C:\Users\rejep\Downloads\bot\jan1\earthquake_predictor\models\preprocessor.pkl
+2026-04-09 22:57:49,431 | INFO     | ml.inference | SHAP explainer инициализирован
+2026-04-09 22:57:49,431 | INFO     | api.app | ML модели загружены
+2026-04-09 22:57:49,431 | INFO     | api.app | Система готова
+INFO:     Application startup complete.
+2026-04-09 22:57:58,250 | INFO     | watchfiles.main | 1 change detected
+C:\Python314\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+2026-04-09 22:57:58,608 | INFO     | watchfiles.main | 4 changes detected
+C:\Python314\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+C:\Python314\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+C:\Python314\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+C:\Python314\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+C:\Python314\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+C:\Python314\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+[OK] База данных инициализирована из внешних источников
+INFO:     127.0.0.1:55733 - "POST /predict HTTP/1.1" 200 OK
+2026-04-09 22:57:59,817 | INFO     | watchfiles.main | 2 changes detected
+C:\Python314\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+C:\Python314\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+C:\Python314\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+C:\Python314\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+2026-04-09 22:59:27,475 | INFO     | watchfiles.main | 4 changes detected
+C:\Python314\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+C:\Python314\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+C:\Python314\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+INFO:     127.0.0.1:55794 - "POST /predict HTTP/1.1" 200 OK
+2026-04-09 22:59:27,840 | INFO     | watchfiles.main | 1 change detected
+2026-04-09 23:00:18,632 | INFO     | watchfiles.main | 1 change detected
+C:\Python314\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+C:\Python314\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+C:\Python314\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+C:\Python314\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+C:\Python314\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+C:\Python314\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+C:\Python314\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+2026-04-09 23:01:19,200 | INFO     | watchfiles.main | 4 changes detected
+INFO:     127.0.0.1:55899 - "POST /predict HTTP/1.1" 200 OK
+2026-04-09 23:01:19,554 | INFO     | watchfiles.main | 1 change detected
+2026-04-09 23:18:41,223 | INFO     | watchfiles.main | 2 changes detected
+2026-04-09 23:48:40,288 | INFO     | watchfiles.main | 2 changes detected
+2026-04-10 00:18:40,324 | INFO     | watchfiles.main | 2 changes detected
+2026-04-10 00:48:40,404 | INFO     | watchfiles.main | 2 changes detected
+2026-04-10 01:18:40,456 | INFO     | watchfiles.main | 2 changes detected
+2026-04-10 01:48:40,481 | INFO     | watchfiles.main | 2 changes detected
+2026-04-10 02:18:40,508 | INFO     | watchfiles.main | 2 changes detected
+2026-04-10 02:48:41,011 | INFO     | watchfiles.main | 2 changes detected
+2026-04-10 03:18:41,536 | INFO     | watchfiles.main | 2 changes detected
+2026-04-10 03:48:41,097 | INFO     | watchfiles.main | 2 changes detected
+2026-04-10 04:18:41,617 | INFO     | watchfiles.main | 2 changes detected
+2026-04-10 04:48:40,783 | INFO     | watchfiles.main | 2 changes detected
+2026-04-10 05:18:40,806 | INFO     | watchfiles.main | 2 changes detected
+2026-04-10 05:48:40,852 | INFO     | watchfiles.main | 2 changes detected
+2026-04-10 06:18:40,930 | INFO     | watchfiles.main | 2 changes detected
+2026-04-10 06:48:41,605 | INFO     | watchfiles.main | 2 changes detected
+2026-04-10 07:18:41,050 | INFO     | watchfiles.main | 2 changes detected
+2026-04-10 07:48:41,098 | INFO     | watchfiles.main | 2 changes detected
+2026-04-10 08:18:41,139 | INFO     | watchfiles.main | 2 changes detected
+2026-04-10 08:48:42,151 | INFO     | watchfiles.main | 2 changes detected
+2026-04-10 09:18:41,219 | INFO     | watchfiles.main | 2 changes detected
+2026-04-10 09:48:41,323 | INFO     | watchfiles.main | 2 changes detected
+2026-04-10 10:18:41,379 | INFO     | watchfiles.main | 2 changes detected
+2026-04-10 10:48:41,428 | INFO     | watchfiles.main | 2 changes detected
+2026-04-10 11:18:41,477 | INFO     | watchfiles.main | 2 changes detected
+2026-04-10 11:48:41,535 | INFO     | watchfiles.main | 2 changes detected
+2026-04-10 12:18:41,583 | INFO     | watchfiles.main | 2 changes detected
+INFO:     127.0.0.1:56226 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+2026-04-10 12:49:06,623 | INFO     | watchfiles.main | 2 changes detected
+2026-04-10 13:18:42,749 | INFO     | watchfiles.main | 2 changes detected
+2026-04-10 13:48:41,717 | INFO     | watchfiles.main | 2 changes detected
+2026-04-10 14:18:41,738 | INFO     | watchfiles.main | 2 changes detected
+2026-04-10 14:54:27,356 | INFO     | watchfiles.main | 2 changes detected
+2026-04-10 15:22:45,585 | INFO     | watchfiles.main | 2 changes detected

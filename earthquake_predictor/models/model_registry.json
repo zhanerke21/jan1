@@ -1,0 +1,106 @@
+{
+  "version": "20260409_225613",
+  "created_at": "2026-04-09T22:56:13.881418",
+  "n_features": 24,
+  "feature_columns": [
+    "magnitude",
+    "depth_km",
+    "distance_to_epicenter_km",
+    "estimated_intensity",
+    "population_total",
+    "population_density",
+    "building_count",
+    "building_density",
+    "built_up_area",
+    "critical_facilities_count",
+    "vs30_proxy",
+    "slope_mean",
+    "site_risk_score",
+    "vulnerability_score",
+    "mag_x_pop_density",
+    "mag_x_bld_density",
+    "intensity_x_vulnerability",
+    "intensity_x_critical",
+    "old_building_ratio",
+    "road_density",
+    "critical_infra_density",
+    "emergency_access_score",
+    "district_exposure_score",
+    "district_fragility_score"
+  ],
+  "model_params": {
+    "fatalities_classifier": {
+      "n_estimators": 200,
+      "max_depth": 8,
+      "learning_rate": 0.05,
+      "scale_pos_weight": 15,
+      "random_state": 42
+    },
+    "fatalities_regressor": {
+      "n_estimators": 300,
+      "max_depth": 7,
+      "learning_rate": 0.03,
+      "random_state": 42
+    },
+    "economic_loss_regressor": {
+      "n_estimators": 300,
+      "max_depth": 8,
+      "learning_rate": 0.05,
+      "random_state": 42
+    },
+    "buildings_regressor": {
+      "n_estimators": 300,
+      "max_depth": 7,
+      "learning_rate": 0.03,
+      "random_state": 42
+    }
+  },
+  "metrics": {
+    "fatalities_classifier": {
+      "test": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "roc_auc": 1.0
+      },
+      "cv_roc_auc": {
+        "mean": 0.95,
+        "std": 0.09999999999999999
+      }
+    },
+    "fatalities_regressor": {
+      "test": {
+        "mae": 168.6793975830078,
+        "rmse": 429.285925986399,
+        "r2": 0.2848395109176636
+      },
+      "cv_r2": {
+        "mean": -3591.1552980065344,
+        "std": 5627.500452250094
+      }
+    },
+    "economic_loss_regressor": {
+      "test": {
+        "mae": 370970496.0,
+        "rmse": 952847680.8908418,
+        "r2": 0.08186423778533936
+      },
+      "cv_r2": {
+        "mean": 0.07845131158828736,
+        "std": 1.0885987211304538
+      }
+    },
+    "buildings_regressor": {
+      "test": {
+        "mae": 2736.1875,
+        "rmse": 3267.755957840181,
+        "r2": -0.07821593288336848
+      },
+      "cv_r2": {
+        "mean": -2762.2337636982306,
+        "std": 3556.1560107303976
+      }
+    }
+  }
+}

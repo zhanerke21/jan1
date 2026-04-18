@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Earthquake Predictor — Прогноз последствий землетрясений</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --bg-primary: #0f172a;
+            --bg-secondary: #1e293b;
+            --bg-card: #1e293b;
+            --bg-card-hover: #334155;
+            --text-primary: #f1f5f9;
+            --text-secondary: #94a3b8;
+            --accent: #3b82f6;
+            --accent-hover: #2563eb;
+            --danger: #ef4444;
+            --warning: #f59e0b;
+            --success: #10b981;
+            --border: #334155;
+            --gradient-start: #3b82f6;
+            --gradient-end: #8b5cf6;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Анимированный фон */
+        .bg-animation {
+            position: fixed;
+            top: 0; left: 0; right: 0; bottom: 0;
+            z-index: -1;
+            overflow: hidden;
+        }
+        .bg-animation::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle at 30% 20%, rgba(59, 130, 246, 0.1) 0%, transparent 50%),
+                        radial-gradient(circle at 70% 80%, rgba(139, 92, 246, 0.1) 0%, transparent 50%);
+            animation: pulse 15s ease-in-out infinite alternate;
+        }
+        @keyframes pulse {
+            0% { transform: translate(0, 0) rotate(0deg); }
+            100% { transform: translate(-5%, -5%) rotate(5deg); }
+        }
+
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end));
+            padding: 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .header::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 50%;
+            background: linear-gradient(to top, var(--bg-primary), transparent);
+        }
+        .header h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+            position: relative;
+            z-index: 1;
+        }
+        .header h1 i { margin-right: 0.5rem; animation: shake 2s infinite; }
+        @keyframes shake {
+            0%, 100% { transform: rotate(0); }
+            10% { transform: rotate(-5deg); }
+            20% { transform: rotate(5deg); }
+            30% { transform: rotate(0); }
+        }
+        .header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        /* Form Card */
+        .form-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 1rem;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+        }
+        .form-card h2 {
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            color: var(--text-primary);
+        }
+        .form-card h2 i { color: var(--accent); margin-right: 0.5rem; }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .form-group label {
+            display: block;
+            font-size: 0.875rem;
+            font-weight: 500;
+            color: var(--text-secondary);
+            margin-bottom: 0.5rem;
+        }
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            background: var(--bg-primary);
+            border: 1px solid var(--border);
+            border-radius: 0.5rem;
+            color: var(--text-primary);
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+        .form-group input:focus, .form-group select:focus {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 1rem 2rem;
+            background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end));
+            color: white;
+            border: none;
+            border-radius: 0.5rem;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(59, 130, 246, 0.4);
+        }
+        .btn:active { transform: translateY(0); }
+        .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+        .preset-btns {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .preset-btn {
+            padding: 0.5rem 1rem;
+            background: var(--bg-primary);
+            border: 1px solid var(--border);
+            border-radius: 0.5rem;
+            color: var(--text-secondary);
+            font-size: 0.875rem;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .preset-btn:hover {
+            border-color: var(--accent);
+            color: var(--text-primary);
+        }
+
+        /* Results */
+        .results { display: none; }
+        .results.active { display: block; }
+
+        .summary-card {
+            background: linear-gradient(135deg, var(--bg-card), var(--bg-card-hover));
+            border: 1px solid var(--border);
+            border-radius: 1rem;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        .summary-card h3 { font-size: 1.25rem; margin-bottom: 1rem; }
+        .summary-card p { color: var(--text-secondary); line-height: 1.6; }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        .stat-item {
+            background: var(--bg-primary);
+            padding: 1rem;
+            border-radius: 0.5rem;
+            text-align: center;
+        }
+        .stat-item .value {
+            font-size: 2rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .stat-item .label {
+            font-size: 0.875rem;
+            color: var(--text-secondary);
+            margin-top: 0.25rem;
+        }
+
+        /* Alerts */
+        .alerts { display: none; }
+        .alerts.active { display: block; }
+        .alert {
+            background: rgba(239, 68, 68, 0.1);
+            border: 1px solid var(--danger);
+            border-radius: 0.5rem;
+            padding: 1rem;
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+        .alert i { color: var(--danger); font-size: 1.25rem; }
+        .alert.warning { background: rgba(245, 158, 11, 0.1); border-color: var(--warning); }
+        .alert.warning i { color: var(--warning); }
+
+        /* District Cards */
+        .districts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 1.5rem;
+        }
+        .district-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 1rem;
+            padding: 1.5rem;
+            transition: transform 0.2s, border-color 0.2s;
+            position: relative;
+            overflow: hidden;
+        }
+        .district-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--gradient-start), var(--gradient-end));
+        }
+        .district-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--accent);
+        }
+        .district-card.danger::before { background: var(--danger); }
+        .district-card.warning::before { background: var(--warning); }
+        .district-card.safe::before { background: var(--success); }
+
+        .district-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+        .district-name {
+            font-size: 1.25rem;
+            font-weight: 600;
+        }
+        .district-city {
+            font-size: 0.875rem;
+            color: var(--text-secondary);
+        }
+        .risk-badge {
+            padding: 0.25rem 0.75rem;
+            border-radius: 9999px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+        .risk-badge.high { background: rgba(239, 68, 68, 0.2); color: var(--danger); }
+        .risk-badge.medium { background: rgba(245, 158, 11, 0.2); color: var(--warning); }
+        .risk-badge.low { background: rgba(16, 185, 129, 0.2); color: var(--success); }
+
+        .district-stats {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 0.75rem;
+            margin-bottom: 1rem;
+        }
+        .district-stat {
+            text-align: center;
+        }
+        .district-stat .val {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+        .district-stat .lbl {
+            font-size: 0.75rem;
+            color: var(--text-secondary);
+        }
+
+        .resources {
+            background: var(--bg-primary);
+            padding: 0.75rem;
+            border-radius: 0.5rem;
+            margin-bottom: 0.75rem;
+        }
+        .resources h4 {
+            font-size: 0.875rem;
+            color: var(--text-secondary);
+            margin-bottom: 0.5rem;
+        }
+        .resources-list {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+        .resource-tag {
+            background: var(--bg-card);
+            padding: 0.25rem 0.5rem;
+            border-radius: 0.25rem;
+            font-size: 0.75rem;
+        }
+        .resource-tag i { margin-right: 0.25rem; color: var(--accent); }
+
+        .explanation {
+            font-size: 0.875rem;
+            color: var(--text-secondary);
+            line-height: 1.5;
+        }
+
+        /* Loading */
+        .loading {
+            display: none;
+            text-align: center;
+            padding: 3rem;
+        }
+        .loading.active { display: block; }
+        .spinner {
+            width: 50px;
+            height: 50px;
+            border: 4px solid var(--border);
+            border-top-color: var(--accent);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 1rem;
+        }
+        @keyframes spin { to { transform: rotate(360deg); } }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-secondary);
+            font-size: 0.875rem;
+        }
+        .footer a { color: var(--accent); text-decoration: none; }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header h1 { font-size: 1.75rem; }
+            .container { padding: 1rem; }
+            .districts-grid { grid-template-columns: 1fr; }
+            .form-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-animation"></div>
+
+    <header class="header">
+        <h1><i class="fas fa-house-crack"></i> Earthquake Predictor</h1>
+        <p>Система прогнозирования последствий землетрясений для Алматы и Чэнду</p>
+    </header>
+
+    <div class="container">
+        <!-- Form -->
+        <div class="form-card">
+            <h2><i class="fas fa-seedling"></i> Параметры землетрясения</h2>
+
+            <div class="preset-btns">
+                <button class="preset-btn" onclick="setPreset(43.25, 76.92, 5.5, 15, 'almaty')">
+                    <i class="fas fa-bolt"></i> Алматы Mw5.5
+                </button>
+                <button class="preset-btn" onclick="setPreset(43.25, 76.92, 7.5, 10, 'almaty')">
+                    <i class="fas fa-bolt"></i> Алматы Mw7.5
+                </button>
+                <button class="preset-btn" onclick="setPreset(30.57, 104.07, 6.8, 12, 'chengdu')">
+                    <i class="fas fa-bolt"></i> Чэнду Mw6.8
+                </button>
+                <button class="preset-btn" onclick="setPreset(30.57, 104.07, 7.9, 15, 'chengdu')">
+                    <i class="fas fa-bolt"></i> Чэнду Mw7.9
+                </button>
+            </div>
+
+            <div class="form-grid">
+                <div class="form-group">
+                    <label><i class="fas fa-location-dot"></i> Широта</label>
+                    <input type="number" id="latitude" value="43.25" step="0.01">
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-location-dot"></i> Долгота</label>
+                    <input type="number" id="longitude" value="76.92" step="0.01">
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-chart-line"></i> Магнитуда (Mw)</label>
+                    <input type="number" id="magnitude" value="5.5" step="0.1" min="0" max="10">
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-arrows-down-to-line"></i> Глубина (км)</label>
+                    <input type="number" id="depth" value="15" step="1" min="1" max="700">
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-city"></i> Город</label>
+                    <select id="city">
+                        <option value="">Все города</option>
+                        <option value="almaty">Алматы</option>
+                        <option value="chengdu">Чэнду</option>
+                    </select>
+                </div>
+            </div>
+
+            <button class="btn" id="predictBtn" onclick="runPrediction()">
+                <i class="fas fa-wand-magic-sparkles"></i> Прогнозировать
+            </button>
+        </div>
+
+        <!-- Loading -->
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <p>Анализ данных и расчёт прогноза...</p>
+        </div>
+
+        <!-- Results -->
+        <div class="results" id="results">
+            <div class="summary-card" id="summaryCard"></div>
+            <div class="alerts" id="alertsContainer"></div>
+            <h2 style="margin-bottom: 1rem;"><i class="fas fa-map-location-dot"></i> Прогноз по районам</h2>
+            <div class="districts-grid" id="districtsGrid"></div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>Источники: <a href="https://earthquake.usgs.gov/" target="_blank">USGS</a>, 
+           <a href="https://www.ncei.noaa.gov/" target="_blank">NOAA</a>, 
+           <a href="https://www.openstreetmap.org/" target="_blank">OpenStreetMap</a></p>
+    </footer>
+
+    <script>
+        const API_URL = window.location.origin;
+
+        function setPreset(lat, lon, mag, depth, city) {
+            document.getElementById('latitude').value = lat;
+            document.getElementById('longitude').value = lon;
+            document.getElementById('magnitude').value = mag;
+            document.getElementById('depth').value = depth;
+            document.getElementById('city').value = city;
+        }
+
+        async function runPrediction() {
+            const btn = document.getElementById('predictBtn');
+            const loading = document.getElementById('loading');
+            const results = document.getElementById('results');
+
+            btn.disabled = true;
+            results.classList.remove('active');
+            loading.classList.add('active');
+
+            const data = {
+                latitude: parseFloat(document.getElementById('latitude').value),
+                longitude: parseFloat(document.getElementById('longitude').value),
+                magnitude: parseFloat(document.getElementById('magnitude').value),
+                depth_km: parseFloat(document.getElementById('depth').value),
+                city_filter: document.getElementById('city').value || null
+            };
+
+            try {
+                const response = await fetch(`${API_URL}/predict`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(data)
+                });
+
+                if (!response.ok) throw new Error('Ошибка сервера');
+
+                const result = await response.json();
+                displayResults(result);
+            } catch (err) {
+                alert('Ошибка: ' + err.message);
+            } finally {
+                btn.disabled = false;
+                loading.classList.remove('active');
+            }
+        }
+
+        function displayResults(data) {
+            const results = document.getElementById('results');
+            const summaryCard = document.getElementById('summaryCard');
+            const alertsContainer = document.getElementById('alertsContainer');
+            const districtsGrid = document.getElementById('districtsGrid');
+
+            // Summary
+            const totalFatalities = data.predictions.reduce((s, p) => s + p.est_fatalities, 0);
+            const totalLoss = data.predictions.reduce((s, p) => s + p.est_economic_loss, 0);
+            const totalBuildings = data.predictions.reduce((s, p) => s + p.est_buildings_damaged, 0);
+
+            summaryCard.innerHTML = `
+                <h3><i class="fas fa-chart-bar"></i> Сводка</h3>
+                <p>${data.summary.replace(/\n/g, '<br>')}</p>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="value">${data.predictions.length}</div>
+                        <div class="label">Районов</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="value">${Math.round(totalFatalities)}</div>
+                        <div class="label">Жертвы</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="value">$${(totalLoss/1e6).toFixed(1)}M</div>
+                        <div class="label">Ущерб</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="value">${Math.round(totalBuildings)}</div>
+                        <div class="label">Здания</div>
+                    </div>
+                </div>
+            `;
+
+            // Alerts
+            if (data.alerts.length > 0) {
+                alertsContainer.classList.add('active');
+                alertsContainer.innerHTML = data.alerts.map(a => `
+                    <div class="alert"><i class="fas fa-triangle-exclamation"></i><span>${a}</span></div>
+                `).join('');
+            } else {
+                alertsContainer.classList.remove('active');
+            }
+
+            // Districts
+            districtsGrid.innerHTML = data.predictions.map(p => {
+                const riskClass = p.est_fatalities > 50 ? 'danger' : p.est_fatalities > 10 ? 'warning' : 'safe';
+                const riskLabel = p.est_fatalities > 50 ? 'Критический' : p.est_fatalities > 10 ? 'Высокий' : p.est_fatalities > 0 ? 'Умеренный' : 'Низкий';
+
+                return `
+                    <div class="district-card ${riskClass}">
+                        <div class="district-header">
+                            <div>
+                                <div class="district-name">${p.district_name}</div>
+                                <div class="district-city">${p.city_name}</div>
+                            </div>
+                            <span class="risk-badge ${riskClass === 'danger' ? 'high' : riskClass === 'warning' ? 'medium' : 'low'}">${riskLabel}</span>
+                        </div>
+                        <div class="district-stats">
+                            <div class="district-stat">
+                                <div class="val">${p.est_fatalities.toFixed(0)}</div>
+                                <div class="lbl">Жертвы</div>
+                            </div>
+                            <div class="district-stat">
+                                <div class="val">$${(p.est_economic_loss/1000).toFixed(0)}K</div>
+                                <div class="lbl">Ущерб</div>
+                            </div>
+                            <div class="district-stat">
+                                <div class="val">${p.est_buildings_damaged.toFixed(0)}</div>
+                                <div class="lbl">Здания</div>
+                            </div>
+                        </div>
+                        <div class="resources">
+                            <h4><i class="fas fa-truck-medical"></i> Ресурсы</h4>
+                            <div class="resources-list">
+                                <span class="resource-tag"><i class="fas fa-users"></i> ${p.recommended_resources.rescue_teams} команд</span>
+                                <span class="resource-tag"><i class="fas fa-kit-medical"></i> ${p.recommended_resources.medical_kits} наборов</span>
+                                <span class="resource-tag"><i class="fas fa-campground"></i> ${p.recommended_resources.temporary_shelters} укрытий</span>
+                            </div>
+                        </div>
+                        <div class="explanation"><i class="fas fa-circle-info"></i> ${p.explanation}</div>
+                    </div>
+                `;
+            }).join('');
+
+            results.classList.add('active');
+        }
+    </script>
+</body>
+</html>

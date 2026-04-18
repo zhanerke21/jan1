@@ -1,0 +1,14 @@
+district_id,district_name,city_id,elevation_mean_m,slope_mean_deg,vs30_ms,site_risk_score
+1,Bostandyk,1,820,4.2,350,0.42
+2,Almaly,1,790,3.8,250,0.62
+3,Medeu,1,1100,12.5,600,0.28
+4,Turksib,1,520,2.1,350,0.52
+5,Zhetysu,1,480,1.8,250,0.58
+6,Nauryzbay,1,400,1.5,350,0.48
+7,Alatau,1,450,2.0,250,0.55
+8,Jinjiang,2,500,1.2,350,0.38
+9,Qingyang,2,510,1.5,250,0.42
+10,Jinniu,2,530,1.8,350,0.32
+11,Wuhou,2,495,1.3,250,0.37
+12,Chenghua,2,515,1.6,350,0.33
+13,Longquanyi,2,520,6.5,600,0.26

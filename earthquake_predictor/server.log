@@ -1,0 +1,46 @@
+2026-04-09 20:32:21,328 | INFO     | __main__ | Запуск API сервера...
+2026-04-09 20:32:21,328 | INFO     | __main__ | Откройте браузер: http://localhost:8000
+INFO:     Will watch for changes in these directories: ['C:\\Users\\rejep\\Downloads\\bot\\jan1\\earthquake_predictor']
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [19108] using WatchFiles
+2026-04-09 20:32:21,923 | INFO     | watchfiles.main | 5 changes detected
+2026-04-09 20:32:22,865 | INFO     | database.database | Database инициализирован: C:\Users\rejep\Downloads\bot\jan1\earthquake_predictor\earthquake_system.db
+INFO:     Started server process [25008]
+INFO:     Waiting for application startup.
+2026-04-09 20:32:22,883 | INFO     | api.app | Инициализация БД...
+2026-04-09 20:32:22,886 | INFO     | database.database | Схема БД инициализирована
+2026-04-09 20:32:22,886 | INFO     | database.init_db | Схема БД создана
+2026-04-09 20:32:22,889 | INFO     | database.init_db | Города загружены из config
+2026-04-09 20:32:22,889 | INFO     | data_sources.gadm_loader | Загружено 13 районов из GeoJSON
+2026-04-09 20:32:22,893 | INFO     | database.init_db | Районы загружены из GADM GeoJSON: 13 записей
+2026-04-09 20:32:22,893 | INFO     | data_sources.worldpop_loader | Загружено 13 записей населения из CSV
+2026-04-09 20:32:22,897 | INFO     | database.init_db | Население загружено из WorldPop CSV: 13 записей
+2026-04-09 20:32:22,900 | INFO     | database.init_db | Здания загружены из CSV
+2026-04-09 20:32:22,903 | INFO     | database.init_db | Условия территории загружены из CSV
+2026-04-09 20:32:22,904 | INFO     | api.app | Загрузка ML моделей...
+2026-04-09 20:32:22,942 | INFO     | watchfiles.main | 5 changes detected
+2026-04-09 20:32:23,009 | INFO     | ml.train_models | Загружено 3/4 моделей
+2026-04-09 20:32:25,644 | INFO     | api.app | ML модели загружены
+2026-04-09 20:32:25,644 | INFO     | api.app | Система готова
+INFO:     Application startup complete.
+2026-04-09 20:32:33,463 | WARNING  | ml.inference | Preprocessor не обучен, используем raw features
+C:\Python314\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+2026-04-09 20:32:33,549 | INFO     | watchfiles.main | 4 changes detected
+C:\Python314\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+C:\Python314\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+C:\Python314\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+C:\Python314\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+C:\Python314\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+C:\Python314\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+[OK] База данных инициализирована из внешних источников
+INFO:     127.0.0.1:51429 - "POST /predict HTTP/1.1" 200 OK
+2026-04-09 20:32:34,867 | INFO     | watchfiles.main | 1 change detected
+2026-04-09 20:48:41,006 | INFO     | watchfiles.main | 2 changes detected
+2026-04-09 21:18:40,025 | INFO     | watchfiles.main | 2 changes detected

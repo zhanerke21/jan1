@@ -1,0 +1,14 @@
+district_id,district_name,city_id,building_count,building_density,non_residential_count,residential_count,avg_building_age_year,old_building_ratio
+1,Bostandyk,1,18500,353.1,5180,13320,35,0.25
+2,Almaly,1,15200,510.1,4712,10488,45,0.40
+3,Medeu,1,11000,156.7,4400,6600,25,0.15
+4,Turksib,1,17000,365.6,5100,11900,40,0.35
+5,Zhetysu,1,13500,390.2,4185,9315,38,0.30
+6,Nauryzbay,1,10500,190.6,3675,6825,20,0.12
+7,Alatau,1,15800,373.5,4740,11060,30,0.22
+8,Jinjiang,2,48000,774.2,16800,31200,28,0.20
+9,Qingyang,2,45000,657.0,17100,27900,35,0.30
+10,Jinniu,2,62000,573.0,19840,42160,25,0.18
+11,Wuhou,2,58000,763.2,20880,37120,22,0.15
+12,Chenghua,2,52000,475.8,17680,34320,20,0.12
+13,Longquanyi,2,42000,75.7,16800,25200,15,0.08

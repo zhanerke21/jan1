@@ -1,0 +1,1 @@
+{"timestamp": "2026-04-09T09:29:28.183482", "earthquake": {"event_id": "pred_1775698168", "source": "api", "time_utc": "2026-04-09 09:29:28", "latitude": 43.25, "longitude": 76.92, "depth_km": 15.0, "magnitude": 5.5, "place": "API prediction request", "status": "reviewed"}, "n_districts": 7, "total_fatalities": 0}

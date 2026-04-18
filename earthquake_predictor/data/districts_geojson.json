@@ -1,0 +1,148 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {"district_id": 1, "city_id": 1, "name": "Bostandyk", "soil_type": "alluvial"},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[76.88, 43.21], [76.93, 43.21], [76.93, 43.25], [76.88, 43.25], [76.88, 43.21]]]
+      },
+      "centroid": [76.905, 43.23],
+      "area_km2": 52.4,
+      "critical_facilities": 45
+    },
+    {
+      "type": "Feature",
+      "properties": {"district_id": 2, "city_id": 1, "name": "Almaly", "soil_type": "soft_clay"},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[76.91, 43.24], [76.95, 43.24], [76.95, 43.26], [76.91, 43.26], [76.91, 43.24]]]
+      },
+      "centroid": [76.93, 43.25],
+      "area_km2": 29.8,
+      "critical_facilities": 62
+    },
+    {
+      "type": "Feature",
+      "properties": {"district_id": 3, "city_id": 1, "name": "Medeu", "soil_type": "rocky"},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[76.94, 43.20], [77.00, 43.20], [77.00, 43.24], [76.94, 43.24], [76.94, 43.20]]]
+      },
+      "centroid": [76.97, 43.22],
+      "area_km2": 70.2,
+      "critical_facilities": 28
+    },
+    {
+      "type": "Feature",
+      "properties": {"district_id": 4, "city_id": 1, "name": "Turksib", "soil_type": "alluvial"},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[76.95, 43.26], [77.01, 43.26], [77.01, 43.30], [76.95, 43.30], [76.95, 43.26]]]
+      },
+      "centroid": [76.98, 43.28],
+      "area_km2": 46.5,
+      "critical_facilities": 38
+    },
+    {
+      "type": "Feature",
+      "properties": {"district_id": 5, "city_id": 1, "name": "Zhetysu", "soil_type": "soft_clay"},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[76.86, 43.27], [76.91, 43.27], [76.91, 43.31], [76.86, 43.31], [76.86, 43.27]]]
+      },
+      "centroid": [76.89, 43.29],
+      "area_km2": 34.6,
+      "critical_facilities": 31
+    },
+    {
+      "type": "Feature",
+      "properties": {"district_id": 6, "city_id": 1, "name": "Nauryzbay", "soil_type": "alluvial"},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[76.79, 43.30], [76.84, 43.30], [76.84, 43.34], [76.79, 43.34], [76.79, 43.30]]]
+      },
+      "centroid": [76.82, 43.32],
+      "area_km2": 55.1,
+      "critical_facilities": 22
+    },
+    {
+      "type": "Feature",
+      "properties": {"district_id": 7, "city_id": 1, "name": "Alatau", "soil_type": "soft_clay"},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[76.84, 43.29], [76.89, 43.29], [76.89, 43.33], [76.84, 43.33], [76.84, 43.29]]]
+      },
+      "centroid": [76.87, 43.31],
+      "area_km2": 42.3,
+      "critical_facilities": 35
+    },
+    {
+      "type": "Feature",
+      "properties": {"district_id": 8, "city_id": 2, "name": "Jinjiang", "soil_type": "alluvial"},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[104.06, 30.63], [104.10, 30.63], [104.10, 30.67], [104.06, 30.67], [104.06, 30.63]]]
+      },
+      "centroid": [104.08, 30.65],
+      "area_km2": 62.0,
+      "critical_facilities": 78
+    },
+    {
+      "type": "Feature",
+      "properties": {"district_id": 9, "city_id": 2, "name": "Qingyang", "soil_type": "soft_clay"},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[104.03, 30.65], [104.07, 30.65], [104.07, 30.69], [104.03, 30.69], [104.03, 30.65]]]
+      },
+      "centroid": [104.05, 30.67],
+      "area_km2": 68.5,
+      "critical_facilities": 71
+    },
+    {
+      "type": "Feature",
+      "properties": {"district_id": 10, "city_id": 2, "name": "Jinniu", "soil_type": "alluvial"},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[104.02, 30.67], [104.06, 30.67], [104.06, 30.71], [104.02, 30.71], [104.02, 30.67]]]
+      },
+      "centroid": [104.04, 30.69],
+      "area_km2": 108.2,
+      "critical_facilities": 95
+    },
+    {
+      "type": "Feature",
+      "properties": {"district_id": 11, "city_id": 2, "name": "Wuhou", "soil_type": "soft_clay"},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[104.02, 30.60], [104.06, 30.60], [104.06, 30.64], [104.02, 30.64], [104.02, 30.60]]]
+      },
+      "centroid": [104.04, 30.62],
+      "area_km2": 76.0,
+      "critical_facilities": 88
+    },
+    {
+      "type": "Feature",
+      "properties": {"district_id": 12, "city_id": 2, "name": "Chenghua", "soil_type": "alluvial"},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[104.10, 30.64], [104.14, 30.64], [104.14, 30.68], [104.10, 30.68], [104.10, 30.64]]]
+      },
+      "centroid": [104.12, 30.66],
+      "area_km2": 109.3,
+      "critical_facilities": 82
+    },
+    {
+      "type": "Feature",
+      "properties": {"district_id": 13, "city_id": 2, "name": "Longquanyi", "soil_type": "rocky"},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[104.25, 30.54], [104.29, 30.54], [104.29, 30.58], [104.25, 30.58], [104.25, 30.54]]]
+      },
+      "centroid": [104.27, 30.56],
+      "area_km2": 556.0,
+      "critical_facilities": 45
+    }
+  ]
+}

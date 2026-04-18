@@ -1,0 +1,14 @@
+district_id,district_name,city_id,road_density_km_per_km2,hospital_count,school_count,fire_station_count,critical_infrastructure_density,emergency_access_score
+1,Bostandyk,1,4.2,5,12,3,0.38,0.72
+2,Almaly,1,5.1,4,10,2,0.31,0.65
+3,Medeu,1,2.8,3,8,2,0.25,0.58
+4,Turksib,1,3.5,4,11,2,0.33,0.68
+5,Zhetysu,1,3.8,3,9,2,0.27,0.62
+6,Nauryzbay,1,2.2,2,7,1,0.19,0.48
+7,Alatau,1,3.2,3,10,2,0.29,0.60
+8,Jinjiang,2,5.8,8,18,5,0.52,0.78
+9,Qingyang,2,5.2,7,16,4,0.48,0.74
+10,Jinniu,2,4.8,9,20,5,0.55,0.80
+11,Wuhou,2,5.5,8,19,5,0.51,0.76
+12,Chenghua,2,4.2,6,15,4,0.42,0.70
+13,Longquanyi,2,2.5,4,12,2,0.32,0.55

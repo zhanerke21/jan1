@@ -1,0 +1,156 @@
+{
+  "generated_at": "2026-04-09T22:56:14.175291",
+  "data_quality": {
+    "total_training_rows": 125,
+    "unique_events": 125,
+    "unique_cities": [
+      "Chengdu",
+      "Almaty"
+    ],
+    "magnitude_range": [
+      3.0,
+      9.1
+    ],
+    "positive_fatalities": 110,
+    "positive_economic_loss": 112,
+    "positive_buildings_damaged": 112,
+    "positive_ratio_fatalities": 0.88,
+    "positive_ratio_loss": 0.896,
+    "positive_ratio_buildings": 0.896,
+    "target_type_distribution": {
+      "allocated": 23,
+      "expert_estimated": 87,
+      "zero_observed": 15
+    },
+    "real_or_expert_count": 0,
+    "allocated_count": 23,
+    "proxy_count": 0
+  },
+  "test_metrics": {
+    "fatalities_classifier": {
+      "test": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "roc_auc": 1.0
+      },
+      "cv_roc_auc": {
+        "mean": 0.95,
+        "std": 0.09999999999999999
+      }
+    },
+    "fatalities_regressor": {
+      "test": {
+        "mae": 168.6793975830078,
+        "rmse": 429.285925986399,
+        "r2": 0.2848395109176636
+      },
+      "cv_r2": {
+        "mean": -3591.1552980065344,
+        "std": 5627.500452250094
+      }
+    },
+    "economic_loss_regressor": {
+      "test": {
+        "mae": 370970496.0,
+        "rmse": 952847680.8908418,
+        "r2": 0.08186423778533936
+      },
+      "cv_r2": {
+        "mean": 0.07845131158828736,
+        "std": 1.0885987211304538
+      }
+    },
+    "buildings_regressor": {
+      "test": {
+        "mae": 2736.1875,
+        "rmse": 3267.755957840181,
+        "r2": -0.07821593288336848
+      },
+      "cv_r2": {
+        "mean": -2762.2337636982306,
+        "std": 3556.1560107303976
+      }
+    }
+  },
+  "baseline_comparison": {
+    "fatalities": {
+      "baseline": {
+        "mae": 424.15,
+        "rmse": 502.75,
+        "r2": -0.0856
+      },
+      "model": {
+        "mae": 149.81,
+        "rmse": 401.61,
+        "r2": 0.3073
+      },
+      "improvement": {
+        "mae_pct": 64.7,
+        "rmse_pct": 20.1,
+        "r2_delta": 0.3928
+      }
+    },
+    "economic_loss": {
+      "baseline": {
+        "mae": 865180032.0,
+        "rmse": 1033029680.36,
+        "r2": -0.0792
+      },
+      "model": {
+        "mae": 370970368.0,
+        "rmse": 952847392.41,
+        "r2": 0.0819
+      },
+      "improvement": {
+        "mae_pct": 57.1,
+        "rmse_pct": 7.8,
+        "r2_delta": 0.161
+      }
+    }
+  },
+  "ablation_study": {
+    "full_model": {
+      "mae": 148.6171112060547,
+      "rmse": 401.54942099323216,
+      "r2": 0.30746281147003174
+    },
+    "without_old_building_ratio": {
+      "mae": 148.6171112060547,
+      "rmse": 401.54942099323216,
+      "r2": 0.30746281147003174,
+      "delta_r2": 0.0
+    },
+    "without_road_density": {
+      "mae": 148.6171112060547,
+      "rmse": 401.54942099323216,
+      "r2": 0.30746281147003174,
+      "delta_r2": 0.0
+    },
+    "without_critical_infra_density": {
+      "mae": 148.6171112060547,
+      "rmse": 401.54942099323216,
+      "r2": 0.30746281147003174,
+      "delta_r2": 0.0
+    },
+    "without_district_exposure_score": {
+      "mae": 148.6171112060547,
+      "rmse": 401.54942099323216,
+      "r2": 0.30746281147003174,
+      "delta_r2": 0.0
+    },
+    "without_district_fragility_score": {
+      "mae": 148.6171112060547,
+      "rmse": 401.54942099323216,
+      "r2": 0.30746281147003174,
+      "delta_r2": 0.0
+    },
+    "without_intensity_x_vulnerability": {
+      "mae": 177.87899780273438,
+      "rmse": 480.9878506781642,
+      "r2": 0.006350338459014893,
+      "delta_r2": -0.30111247301101685
+    }
+  }
+}

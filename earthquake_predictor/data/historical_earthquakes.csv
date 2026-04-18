@@ -1,0 +1,126 @@
+event_id,source,year,month,day,latitude,longitude,depth_km,magnitude,place,district_id,district_name,city_id,city_name,fatalities,economic_loss_usd,buildings_damaged,target_type,notes
+hist_001,composite,1989,10,17,37.04,-121.88,18.0,6.9,Loma Prieta CA,1,Bostandyk,1,Almaty,45,85000000,320,allocated,Proportional allocation from event-level
+hist_002,composite,1989,10,17,37.04,-121.88,18.0,6.9,Loma Prieta CA,2,Almaly,1,Almaty,78,156000000,580,allocated,Soft clay amplification
+hist_003,composite,1989,10,17,37.04,-121.88,18.0,6.9,Loma Prieta CA,4,Turksib,1,Almaty,12,22000000,95,allocated,Farther from epicenter
+hist_004,composite,1989,10,17,37.04,-121.88,18.0,6.9,Loma Prieta CA,8,Jinjiang,2,Chengdu,25,48000000,180,allocated,Proportional allocation
+hist_005,composite,1989,10,17,37.04,-121.88,18.0,6.9,Loma Prieta CA,10,Jinniu,2,Chengdu,8,15000000,60,allocated,Proportional allocation
+hist_006,composite,1994,1,17,34.21,-118.54,18.4,6.7,Northridge CA,2,Almaly,1,Almaty,65,142000000,480,allocated,Soft clay amplification
+hist_007,composite,1994,1,17,34.21,-118.54,18.4,6.7,Northridge CA,5,Zhetysu,1,Almaty,35,78000000,260,allocated,Proportional allocation
+hist_008,composite,1994,1,17,34.21,-118.54,18.4,6.7,Northridge CA,9,Qingyang,2,Chengdu,42,95000000,340,allocated,Proportional allocation
+hist_009,expert_est,2008,5,12,31.0,103.4,19.0,7.9,Wenchuan China,8,Jinjiang,2,Chengdu,2800,5800000000,18500,expert_estimated,Close to actual event region
+hist_010,expert_est,2008,5,12,31.0,103.4,19.0,7.9,Wenchuan China,9,Qingyang,2,Chengdu,2200,4200000000,14200,expert_estimated,Close to actual event region
+hist_011,expert_est,2008,5,12,31.0,103.4,19.0,7.9,Wenchuan China,10,Jinniu,2,Chengdu,3500,7200000000,22000,expert_estimated,Close to actual event region
+hist_012,expert_est,2008,5,12,31.0,103.4,19.0,7.9,Wenchuan China,11,Wuhou,2,Chengdu,1800,3800000000,11500,expert_estimated,Close to actual event region
+hist_013,expert_est,2008,5,12,31.0,103.4,19.0,7.9,Wenchuan China,12,Chenghua,2,Chengdu,1500,3100000000,9800,expert_estimated,Close to actual event region
+hist_014,expert_est,2008,5,12,31.0,103.4,19.0,7.9,Wenchuan China,1,Bostandyk,1,Almaty,120,280000000,850,expert_estimated,Scaled from Wenchuan
+hist_015,expert_est,2008,5,12,31.0,103.4,19.0,7.9,Wenchuan China,2,Almaly,1,Almaty,185,420000000,1200,expert_estimated,Scaled from Wenchuan
+hist_016,expert_est,2010,1,12,18.44,-72.57,13.0,7.0,Haiti,1,Bostandyk,1,Almaty,95,210000000,720,expert_estimated,Shallow high damage proxy
+hist_017,expert_est,2010,1,12,18.44,-72.57,13.0,7.0,Haiti,2,Almaly,1,Almaty,142,320000000,1050,expert_estimated,Soft clay amplification
+hist_018,expert_est,2010,1,12,18.44,-72.57,13.0,7.0,Haiti,8,Jinjiang,2,Chengdu,88,195000000,680,expert_estimated,Proportional allocation
+hist_019,expert_est,2010,1,12,18.44,-72.57,13.0,7.0,Haiti,10,Jinniu,2,Chengdu,125,280000000,920,expert_estimated,Proportional allocation
+hist_020,composite,2011,3,11,38.32,142.37,29.0,9.1,Tohoku Japan,1,Bostandyk,1,Almaty,5,45000000,120,allocated,Distant tsunami dominant
+hist_021,composite,2011,3,11,38.32,142.37,29.0,9.1,Tohoku Japan,8,Jinjiang,2,Chengdu,3,28000000,80,allocated,Distant
+hist_022,expert_est,2015,4,25,28.15,84.71,8.2,7.8,Gorkha Nepal,1,Bostandyk,1,Almaty,85,190000000,650,expert_estimated,Mountain region proxy
+hist_023,expert_est,2015,4,25,28.15,84.71,8.2,7.8,Gorkha Nepal,2,Almaly,1,Almaty,125,285000000,920,expert_estimated,Soft clay amplification
+hist_024,expert_est,2015,4,25,28.15,84.71,8.2,7.8,Gorkha Nepal,3,Medeu,1,Almaty,42,95000000,320,expert_estimated,Rocky fewer buildings
+hist_025,expert_est,2015,4,25,28.15,84.71,8.2,7.8,Gorkha Nepal,8,Jinjiang,2,Chengdu,72,165000000,520,expert_estimated,Proportional allocation
+hist_026,expert_est,2015,4,25,28.15,84.71,8.2,7.8,Gorkha Nepal,9,Qingyang,2,Chengdu,58,135000000,420,expert_estimated,Proportional allocation
+hist_027,expert_est,2017,9,19,18.40,-98.72,51.0,7.1,Puebla Mexico,2,Almaly,1,Almaty,38,85000000,290,expert_estimated,Deep earthquake
+hist_028,expert_est,2017,9,19,18.40,-98.72,51.0,7.1,Puebla Mexico,5,Zhetysu,1,Almaty,22,52000000,170,expert_estimated,Proportional allocation
+hist_029,expert_est,2017,9,19,18.40,-98.72,51.0,7.1,Puebla Mexico,10,Jinniu,2,Chengdu,32,72000000,240,expert_estimated,Proportional allocation
+hist_030,expert_est,2020,1,24,38.39,39.08,10.0,6.7,Elazig Turkey,1,Bostandyk,1,Almaty,18,38000000,130,expert_estimated,Shallow moderate
+hist_031,expert_est,2020,1,24,38.39,39.08,10.0,6.7,Elazig Turkey,4,Turksib,1,Almaty,12,25000000,85,expert_estimated,Proportional allocation
+hist_032,expert_est,2020,1,24,38.39,39.08,10.0,6.7,Elazig Turkey,9,Qingyang,2,Chengdu,15,32000000,105,expert_estimated,Proportional allocation
+hist_033,expert_est,2021,8,14,18.42,-73.47,10.0,7.2,Haiti,2,Almaly,1,Almaty,48,108000000,360,expert_estimated,Shallow high damage
+hist_034,expert_est,2021,8,14,18.42,-73.47,10.0,7.2,Haiti,6,Nauryzbay,1,Almaty,15,35000000,120,expert_estimated,Peripheral district
+hist_035,expert_est,2021,8,14,18.42,-73.47,10.0,7.2,Haiti,11,Wuhou,2,Chengdu,42,95000000,310,expert_estimated,Proportional allocation
+hist_036,expert_est,2023,2,6,37.23,37.02,17.9,7.8,Kahramanmaras Turkey,1,Bostandyk,1,Almaty,185,420000000,1400,expert_estimated,Major event
+hist_037,expert_est,2023,2,6,37.23,37.02,17.9,7.8,Kahramanmaras Turkey,2,Almaly,1,Almaty,265,580000000,1950,expert_estimated,Soft clay amplification
+hist_038,expert_est,2023,2,6,37.23,37.02,17.9,7.8,Kahramanmaras Turkey,4,Turksib,1,Almaty,125,285000000,920,expert_estimated,Proportional allocation
+hist_039,expert_est,2023,2,6,37.23,37.02,17.9,7.8,Kahramanmaras Turkey,5,Zhetysu,1,Almaty,95,210000000,680,expert_estimated,Proportional allocation
+hist_040,expert_est,2023,2,6,37.23,37.02,17.9,7.8,Kahramanmaras Turkey,7,Alatau,1,Almaty,142,320000000,1050,expert_estimated,Proportional allocation
+hist_041,expert_est,2023,2,6,37.23,37.02,17.9,7.8,Kahramanmaras Turkey,8,Jinjiang,2,Chengdu,155,350000000,1120,expert_estimated,Proportional allocation
+hist_042,expert_est,2023,2,6,37.23,37.02,17.9,7.8,Kahramanmaras Turkey,9,Qingyang,2,Chengdu,128,290000000,920,expert_estimated,Proportional allocation
+hist_043,expert_est,2023,2,6,37.23,37.02,17.9,7.8,Kahramanmaras Turkey,10,Jinniu,2,Chengdu,185,420000000,1320,expert_estimated,Proportional allocation
+hist_044,expert_est,2023,2,6,37.23,37.02,17.9,7.8,Kahramanmaras Turkey,11,Wuhou,2,Chengdu,145,330000000,1020,expert_estimated,Proportional allocation
+hist_045,expert_est,2023,2,6,37.23,37.02,17.9,7.8,Kahramanmaras Turkey,12,Chenghua,2,Chengdu,112,255000000,780,expert_estimated,Proportional allocation
+hist_046,expert_est,2023,2,6,38.02,37.20,10.0,7.5,Elbistan Turkey,3,Medeu,1,Almaty,35,78000000,260,expert_estimated,Aftershock rocky
+hist_047,expert_est,2023,2,6,38.02,37.20,10.0,7.5,Elbistan Turkey,6,Nauryzbay,1,Almaty,42,95000000,320,expert_estimated,Aftershock
+hist_048,expert_est,2023,2,6,38.02,37.20,10.0,7.5,Elbistan Turkey,13,Longquanyi,2,Chengdu,38,85000000,280,expert_estimated,Aftershock rocky
+hist_049,expert_est,2024,1,1,37.50,137.25,10.0,7.5,Noto Japan,1,Bostandyk,1,Almaty,8,18000000,62,expert_estimated,Distant
+hist_050,expert_est,2024,1,1,37.50,137.25,10.0,7.5,Noto Japan,8,Jinjiang,2,Chengdu,6,14000000,48,expert_estimated,Distant
+hist_051,regional,2003,11,17,43.35,77.05,15.0,6.2,Kemin Kazakhstan,1,Bostandyk,1,Almaty,15,35000000,120,expert_estimated,Historical local
+hist_052,regional,2003,11,17,43.35,77.05,15.0,6.2,Kemin Kazakhstan,2,Almaly,1,Almaty,22,52000000,180,expert_estimated,Close to city
+hist_053,regional,2003,11,17,43.35,77.05,15.0,6.2,Kemin Kazakhstan,3,Medeu,1,Almaty,8,18000000,55,expert_estimated,Rocky area
+hist_054,regional,2003,11,17,43.35,77.05,15.0,6.2,Kemin Kazakhstan,4,Turksib,1,Almaty,12,28000000,85,expert_estimated,Proportional
+hist_055,regional,2003,11,17,43.35,77.05,15.0,6.2,Kemin Kazakhstan,7,Alatau,1,Almaty,10,22000000,72,expert_estimated,Proportional
+hist_056,regional,1911,1,3,43.15,77.15,20.0,8.0,Verny Kazakhstan,1,Bostandyk,1,Almaty,180,420000000,1200,expert_estimated,Verny earthquake
+hist_057,regional,1911,1,3,43.15,77.15,20.0,8.0,Verny Kazakhstan,2,Almaly,1,Almaty,245,580000000,1650,expert_estimated,Most affected
+hist_058,regional,1911,1,3,43.15,77.15,20.0,8.0,Verny Kazakhstan,3,Medeu,1,Almaty,120,285000000,780,expert_estimated,Epicenter nearby
+hist_059,regional,1911,1,3,43.15,77.15,20.0,8.0,Verny Kazakhstan,4,Turksib,1,Almaty,95,220000000,620,expert_estimated,Proportional
+hist_060,regional,1911,1,3,43.15,77.15,20.0,8.0,Verny Kazakhstan,5,Zhetysu,1,Almaty,85,195000000,550,expert_estimated,Proportional
+hist_061,regional,1911,1,3,43.15,77.15,20.0,8.0,Verny Kazakhstan,7,Alatau,1,Almaty,78,180000000,500,expert_estimated,Proportional
+hist_062,regional,1911,1,3,43.15,77.15,20.0,8.0,Verny Kazakhstan,8,Jinjiang,2,Chengdu,35,82000000,240,expert_estimated,Distant scaled
+hist_063,regional,1911,1,3,43.15,77.15,20.0,8.0,Verny Kazakhstan,10,Jinniu,2,Chengdu,42,98000000,290,expert_estimated,Distant scaled
+hist_064,regional,2018,6,15,43.20,76.95,12.0,5.0,Near Almaty,2,Almaly,1,Almaty,28,65000000,220,expert_estimated,Simulated nearby
+hist_065,regional,2018,6,15,43.20,76.95,12.0,5.0,Near Almaty,1,Bostandyk,1,Almaty,18,42000000,140,expert_estimated,Simulated nearby
+hist_066,regional,2018,6,15,43.20,76.95,12.0,5.0,Near Almaty,4,Turksib,1,Almaty,12,28000000,85,expert_estimated,Simulated nearby
+hist_067,regional,2018,6,15,43.20,76.95,12.0,5.0,Near Almaty,9,Qingyang,2,Chengdu,8,18000000,55,expert_estimated,Distant
+hist_068,regional,2018,6,15,43.20,76.95,12.0,5.0,Near Almaty,11,Wuhou,2,Chengdu,6,14000000,42,expert_estimated,Distant
+hist_069,zero_case,2019,3,20,43.25,76.92,25.0,3.2,Almaty micro,1,Bostandyk,1,Almaty,0,0,0,zero_observed,Micro earthquake
+hist_070,zero_case,2019,3,20,43.25,76.92,25.0,3.2,Almaty micro,2,Almaly,1,Almaty,0,0,0,zero_observed,Micro earthquake
+hist_071,zero_case,2019,3,20,43.25,76.92,25.0,3.2,Almaty micro,8,Jinjiang,2,Chengdu,0,0,0,zero_observed,Micro earthquake
+hist_072,zero_case,2020,8,15,30.57,104.07,30.0,3.5,Chengdu micro,10,Jinniu,2,Chengdu,0,0,0,zero_observed,Micro earthquake
+hist_073,zero_case,2020,8,15,30.57,104.07,30.0,3.5,Chengdu micro,11,Wuhou,2,Chengdu,0,0,0,zero_observed,Micro earthquake
+hist_074,zero_case,2021,11,5,43.28,76.88,20.0,3.8,Almaty minor,3,Medeu,1,Almaty,0,5000,2,zero_observed,Minor almost no damage
+hist_075,zero_case,2022,4,10,30.60,104.10,15.0,4.0,Chengdu minor,12,Chenghua,2,Chengdu,0,12000,5,zero_observed,Minor
+hist_076,expert_est,2008,5,12,31.0,103.4,19.0,7.9,Wenchuan China,13,Longquanyi,2,Chengdu,650,1350000000,4200,expert_estimated,Peripheral Chengdu
+hist_077,expert_est,2010,1,12,18.44,-72.57,13.0,7.0,Haiti,3,Medeu,1,Almaty,55,125000000,380,expert_estimated,Rocky district
+hist_078,expert_est,2015,4,25,28.15,84.71,8.2,7.8,Gorkha Nepal,4,Turksib,1,Almaty,68,155000000,480,expert_estimated,Alluvial soil
+hist_079,expert_est,2023,2,6,37.23,37.02,17.9,7.8,Kahramanmaras Turkey,3,Medeu,1,Almaty,82,185000000,580,expert_estimated,Rocky moderate
+hist_080,expert_est,2023,2,6,37.23,37.02,17.9,7.8,Kahramanmaras Turkey,5,Zhetysu,1,Almaty,95,210000000,680,expert_estimated,Soft clay
+hist_081,expert_est,2023,2,6,37.23,37.02,17.9,7.8,Kahramanmaras Turkey,6,Nauryzbay,1,Almaty,62,140000000,420,expert_estimated,Peripheral
+hist_082,expert_est,2023,2,6,37.23,37.02,17.9,7.8,Kahramanmaras Turkey,13,Longquanyi,2,Chengdu,95,215000000,650,expert_estimated,Rocky Chengdu
+hist_083,composite,1999,8,17,40.74,29.96,17.0,7.6,Izmit Turkey,1,Bostandyk,1,Almaty,55,125000000,420,allocated,Strike-slip proxy
+hist_084,composite,1999,8,17,40.74,29.96,17.0,7.6,Izmit Turkey,2,Almaly,1,Almaty,82,185000000,620,allocated,Soft clay amplification
+hist_085,composite,1999,8,17,40.74,29.96,17.0,7.6,Izmit Turkey,8,Jinjiang,2,Chengdu,42,95000000,280,allocated,Proportional
+hist_086,composite,1999,8,17,40.74,29.96,17.0,7.6,Izmit Turkey,9,Qingyang,2,Chengdu,35,78000000,220,allocated,Proportional
+hist_087,composite,1999,9,20,23.85,120.82,33.0,7.6,Chi-Chi Taiwan,8,Jinjiang,2,Chengdu,38,85000000,260,allocated,Thrust fault proxy
+hist_088,composite,1999,9,20,23.85,120.82,33.0,7.6,Chi-Chi Taiwan,10,Jinniu,2,Chengdu,52,118000000,380,allocated,Proportional
+hist_089,composite,1999,9,20,23.85,120.82,33.0,7.6,Chi-Chi Taiwan,11,Wuhou,2,Chengdu,28,62000000,180,allocated,Proportional
+hist_090,composite,2004,12,26,3.30,95.78,30.0,9.1,Sumatra Indonesia,1,Bostandyk,1,Almaty,3,25000000,85,allocated,Very distant
+hist_091,composite,2004,12,26,3.30,95.78,30.0,9.1,Sumatra Indonesia,8,Jinjiang,2,Chengdu,2,18000000,62,allocated,Very distant
+hist_092,composite,2016,4,16,-0.25,-79.64,20.0,7.8,Ecuador,1,Bostandyk,1,Almaty,22,48000000,160,allocated,Subduction proxy
+hist_093,composite,2016,4,16,-0.25,-79.64,20.0,7.8,Ecuador,2,Almaly,1,Almaty,32,72000000,240,allocated,Soft clay amplification
+hist_094,composite,2016,4,16,-0.25,-79.64,20.0,7.8,Ecuador,8,Jinjiang,2,Chengdu,18,40000000,130,allocated,Proportional
+hist_095,composite,2016,4,16,-0.25,-79.64,20.0,7.8,Ecuador,9,Qingyang,2,Chengdu,15,33000000,105,allocated,Proportional
+hist_096,regional,2013,4,20,30.30,103.00,13.0,6.6,Lushan China,8,Jinjiang,2,Chengdu,42,95000000,320,expert_estimated,Near Chengdu
+hist_097,regional,2013,4,20,30.30,103.00,13.0,6.6,Lushan China,9,Qingyang,2,Chengdu,35,78000000,260,expert_estimated,Near Chengdu
+hist_098,regional,2013,4,20,30.30,103.00,13.0,6.6,Lushan China,10,Jinniu,2,Chengdu,52,118000000,380,expert_estimated,Near Chengdu
+hist_099,regional,2013,4,20,30.30,103.00,13.0,6.6,Lushan China,11,Wuhou,2,Chengdu,28,62000000,180,expert_estimated,Near Chengdu
+hist_100,regional,2013,4,20,30.30,103.00,13.0,6.6,Lushan China,12,Chenghua,2,Chengdu,22,48000000,140,expert_estimated,Near Chengdu
+hist_101,regional,2017,11,12,34.90,45.75,19.0,7.3,Iran-Iraq border,1,Bostandyk,1,Almaty,18,40000000,120,expert_estimated,Regional proxy
+hist_102,regional,2017,11,12,34.90,45.75,19.0,7.3,Iran-Iraq border,2,Almaly,1,Almaty,25,56000000,165,expert_estimated,Soft clay
+hist_103,regional,2017,11,12,34.90,45.75,19.0,7.3,Iran-Iraq border,4,Turksib,1,Almaty,12,26000000,78,expert_estimated,Proportional
+hist_104,regional,2017,11,12,34.90,45.75,19.0,7.3,Iran-Iraq border,5,Zhetysu,1,Almaty,8,18000000,52,expert_estimated,Proportional
+hist_105,regional,2017,11,12,34.90,45.75,19.0,7.3,Iran-Iraq border,8,Jinjiang,2,Chengdu,12,26000000,85,expert_estimated,Proportional
+hist_106,regional,2017,11,12,34.90,45.75,19.0,7.3,Iran-Iraq border,10,Jinniu,2,Chengdu,8,18000000,55,expert_estimated,Proportional
+hist_107,zero_case,2019,6,15,43.30,76.85,15.0,3.0,Almaty very small,1,Bostandyk,1,Almaty,0,0,0,zero_observed,No damage expected
+hist_108,zero_case,2019,6,15,43.30,76.85,15.0,3.0,Almaty very small,2,Almaly,1,Almaty,0,0,0,zero_observed,No damage expected
+hist_109,zero_case,2019,6,15,43.30,76.85,15.0,3.0,Almaty very small,3,Medeu,1,Almaty,0,0,0,zero_observed,No damage expected
+hist_110,zero_case,2019,6,15,43.30,76.85,15.0,3.0,Almaty very small,4,Turksib,1,Almaty,0,0,0,zero_observed,No damage expected
+hist_111,zero_case,2019,6,15,43.30,76.85,15.0,3.0,Almaty very small,5,Zhetysu,1,Almaty,0,0,0,zero_observed,No damage expected
+hist_112,zero_case,2019,6,15,43.30,76.85,15.0,3.0,Almaty very small,7,Alatau,1,Almaty,0,0,0,zero_observed,No damage expected
+hist_113,zero_case,2019,6,15,43.30,76.85,15.0,3.0,Almaty very small,8,Jinjiang,2,Chengdu,0,0,0,zero_observed,No damage expected
+hist_114,zero_case,2019,6,15,43.30,76.85,15.0,3.0,Almaty very small,10,Jinniu,2,Chengdu,0,0,0,zero_observed,No damage expected
+hist_115,regional,2022,6,1,30.38,102.92,10.0,6.1,Lushan China 2,8,Jinjiang,2,Chengdu,12,26000000,85,expert_estimated,Near Chengdu
+hist_116,regional,2022,6,1,30.38,102.92,10.0,6.1,Lushan China 2,9,Qingyang,2,Chengdu,8,18000000,55,expert_estimated,Near Chengdu
+hist_117,regional,2022,6,1,30.38,102.92,10.0,6.1,Lushan China 2,10,Jinniu,2,Chengdu,15,33000000,105,expert_estimated,Near Chengdu
+hist_118,regional,2022,9,5,29.59,102.08,16.0,6.6,Luding China,8,Jinjiang,2,Chengdu,18,40000000,120,expert_estimated,Western Sichuan
+hist_119,regional,2022,9,5,29.59,102.08,16.0,6.6,Luding China,9,Qingyang,2,Chengdu,12,26000000,78,expert_estimated,Western Sichuan
+hist_120,regional,2022,9,5,29.59,102.08,16.0,6.6,Luding China,10,Jinniu,2,Chengdu,22,48000000,160,expert_estimated,Western Sichuan
+hist_121,regional,2022,9,5,29.59,102.08,16.0,6.6,Luding China,11,Wuhou,2,Chengdu,8,18000000,52,expert_estimated,Western Sichuan
+hist_122,regional,2022,9,5,29.59,102.08,16.0,6.6,Luding China,12,Chenghua,2,Chengdu,6,14000000,38,expert_estimated,Western Sichuan
+hist_123,expert_est,2023,12,18,35.70,103.17,10.0,6.2,Jishishan China,8,Jinjiang,2,Chengdu,5,12000000,32,expert_estimated,Gansu earthquake
+hist_124,expert_est,2023,12,18,35.70,103.17,10.0,6.2,Jishishan China,9,Qingyang,2,Chengdu,3,8000000,18,expert_estimated,Gansu earthquake
+hist_125,expert_est,2023,12,18,35.70,103.17,10.0,6.2,Jishishan China,10,Jinniu,2,Chengdu,8,18000000,55,expert_estimated,Gansu earthquake

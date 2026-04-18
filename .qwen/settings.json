@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install *)",
+      "Bash(python *)",
+      "Bash(timeout *)",
+      "Bash(curl *)",
+      "Bash(taskkill *)",
+      "Bash(tasklist)",
+      "Bash(uvicorn *)",
+      "Bash(netstat *)",
+      "Bash(start *)",
+      "Bash(type *)",
+      "Bash(dir *)"
+    ]
+  },
+  "$version": 3
+}
